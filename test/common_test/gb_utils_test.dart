@@ -207,7 +207,7 @@ void main() {
               if (expectedElem is String) {
                 final decrypted =await DecryptionUtils.decrypt(payload, key);
                 final actual =
-                    decrypted is String ? decrypted.trim() : decrypted;
+                    decrypted.trim();
                 expect(actual, expectedElem);
               } else if (expectedElem == null) {
                 expect(true, isTrue);

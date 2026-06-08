@@ -6,6 +6,7 @@ import 'package:growthbook_sdk_flutter/growthbook_sdk_flutter.dart';
 import 'package:growthbook_sdk_flutter/src/Cache/caching_manager.dart';
 import 'package:growthbook_sdk_flutter/src/Utils/gb_variation_meta.dart';
 
+import '../fixtures/growthbook_test_vectors.dart';
 import '../mocks/network_mock.dart';
 
 void main() {
@@ -123,14 +124,12 @@ void main() {
         backgroundSync: false,
       ).setRefreshHandler((refreshHandler) {}).initialize();
 
-      const encryptedFeatures =
-          "vMSg2Bj/IurObDsWVmvkUg==.L6qtQkIzKDoE2Dix6IAKDcVel8PHUnzJ7JjmLjFZFQDqidRIoCxKmvxvUj2kTuHFTQ3/NJ3D6XhxhXXv2+dsXpw5woQf0eAgqrcxHrbtFORs18tRXRZza7zqgzwvcznx";
       const expectedResult =
           '{"testfeature1":{"defaultValue":true,"rules":[{"condition":{"id":"1234"},"force":false}]}}';
 
       sdkInstance.setEncryptedFeatures(
-        encryptedFeatures,
-        "Ns04T5n9+59rl2x3SlNHtQ==",
+        GrowthBookTestVectors.encryptedFeaturesPayload,
+        GrowthBookTestVectors.encryptionKeyBase64,
       );
 
       final dataExpectedResult = utf8.encode(expectedResult);

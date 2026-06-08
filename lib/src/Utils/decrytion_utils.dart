@@ -3,7 +3,7 @@ import 'dart:typed_data';
 import 'package:pointycastle/export.dart';
 
 class DecryptionUtils {
-  static decrypt(String payload, String encryptionKey) async {
+  static Future<String> decrypt(String payload, String encryptionKey) async {
     if (!payload.contains('.')) {
       throw DecryptionError.invalidPayload;
     }

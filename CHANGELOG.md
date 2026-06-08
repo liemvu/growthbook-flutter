@@ -1,10 +1,14 @@
-## [4.1.1](https://github.com/growthbook/growthbook-flutter/compare/v4.1.0...v4.1.1) (2025-11-21)
-
+## 4.2.4+vsf.2 (2026-04-23)
 
 ### Bug Fixes
 
-* **feature_viewmodel:** implement single-flight for feature fetch ([5bbeb13](https://github.com/growthbook/growthbook-flutter/commit/5bbeb137cd3c8ec69b6f1b7526f1eaef769def4a))
-* growthbook feth/refresh logic update ([ff76f2a](https://github.com/growthbook/growthbook-flutter/commit/ff76f2aeec4a39b02d444fde34b1eead427eb986))
+* Update pointycastle dependency to ^4.0.0 to resolve version conflicts.
+
+## 4.2.4+vsf.1 (2026-04-21)
+
+### Features
+
+* Allow passing a custom `Dio` instance via constructor (`DioClient({Dio? dio})`).
 
 ## [4.2.4](https://github.com/growthbook/growthbook-flutter/compare/v4.2.3...v4.2.4) (2026-03-05)
 
@@ -43,6 +47,14 @@
 ### Features
 
 * Implement ETag caching ([#132](https://github.com/growthbook/growthbook-flutter/issues/132)) ([0c86fb5](https://github.com/growthbook/growthbook-flutter/commit/0c86fb5ed93d14a638ae5c997c931e3dcdae5881))
+
+## [4.1.1](https://github.com/growthbook/growthbook-flutter/compare/v4.1.0...v4.1.1) (2025-11-21)
+
+
+### Bug Fixes
+
+* **feature_viewmodel:** implement single-flight for feature fetch ([5bbeb13](https://github.com/growthbook/growthbook-flutter/commit/5bbeb137cd3c8ec69b6f1b7526f1eaef769def4a))
+* growthbook feth/refresh logic update ([ff76f2a](https://github.com/growthbook/growthbook-flutter/commit/ff76f2aeec4a39b02d444fde34b1eead427eb986))
 
 ## [4.1.0](https://github.com/growthbook/growthbook-flutter/compare/v4.0.0...v4.1.0) (2025-10-02)
 

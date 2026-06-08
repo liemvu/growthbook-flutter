@@ -32,7 +32,7 @@ abstract class BaseClient {
 }
 
 class DioClient extends BaseClient {
-  DioClient() : _dio = Dio();
+  DioClient({Dio? dio}) : _dio = dio ?? Dio();
 
   final Dio _dio;
 
